@@ -307,6 +307,10 @@ h1 .kicker{font-size:16px;margin-bottom:18px}
 .dec-ch{color:var(--black);text-shadow:3px 0 var(--yellow),-2px 0 var(--cyan)}
 .funds .dec-ch,.videos .dec-ch{color:var(--cyan);text-shadow:2px 0 var(--yellow)}
 .contact .dec-ch,.about .dec-ch{color:var(--white);text-shadow:2px 0 var(--black)}
+
+.logo-grid div{min-height:0;overflow:hidden}
+.lg[data-tall]{height:100px}
+@media (max-width:600px){.lg[data-tall]{height:64px}}
 </style>
 </head>
 <body>
@@ -340,7 +344,6 @@ h1 .kicker{font-size:16px;margin-bottom:18px}
 <!-- עבודות נבחרות -->
 <section class="sec" id="works">
   <div class="wrap">
-    <p class="kicker">קמפיינים, שילוט חוצות ומודעות עיתון</p>
     <h2 class="sec-title">מלוא הטנא קריאטיב</h2>
     <div class="grid">
 
@@ -400,7 +403,6 @@ h1 .kicker{font-size:16px;margin-bottom:18px}
 <!-- וידאו -->
 <section class="sec videos" id="videos">
   <div class="wrap">
-    <p class="kicker">סרטונים פוליטיים וסאטיריים</p>
     <h2 class="sec-title">נכנס בריף, יצא סרטון.</h2>
     <div class="vwall">
       <button class="wl-b tall" data-src="assets/video/asaf-friends.mp4" onclick="openLocal(this.dataset.src)" aria-label="נגן: חברים כותבים לאסף"><img width="700" height="1244" src="img/video-asaf-zamir-friends.webp" alt="סרטון: חברים כותבים לאסף" loading="lazy"></button>
@@ -418,7 +420,6 @@ h1 .kicker{font-size:16px;margin-bottom:18px}
 <!-- גיוסי המונים -->
 <section class="sec funds" id="funds">
   <div class="wrap">
-    <p class="kicker">ניהול קמפייני גיוס המונים</p>
     <h2 class="sec-title">גייסו <small class="aside">(מההמונים)</small> ונהנו:</h2>
     <ul>
       <li><p class="num">1,000,000+ <small>₪</small></p><p>הליכודניקים החדשים</p></li>
@@ -432,7 +433,6 @@ h1 .kicker{font-size:16px;margin-bottom:18px}
 <!-- לוגואים -->
 <section class="sec logos">
   <div class="wrap">
-    <p class="kicker">לקוחות שעבדתי איתם</p>
     <h2 class="sec-title">ניסו ונהנו.</h2>
     <div class="logo-grid">
         <div><span class="lg" role="img" aria-label="עיריית תל אביב-יפו" style="--src:url(assets/logos-mono/tlv.png)"></span></div>
@@ -454,7 +454,7 @@ h1 .kicker{font-size:16px;margin-bottom:18px}
         <div><span class="lg" role="img" aria-label="חמניות" style="--src:url(assets/logos-mono/hamaniot.png)"></span></div>
         <div><span class="lg" role="img" aria-label="תעשייה" style="--src:url(assets/logos-mono/taasiya.png)"></span></div>
         <div><span class="lg" role="img" aria-label="Moveo Creative" style="--src:url(assets/logos-mono/moveo.png)"></span></div>
-        <div><span class="lg" role="img" aria-label="משרד התפוצות" style="--src:url(assets/logos-mono/tfutzot.png);height:min(108px,100%)"></span></div>
+        <div><span class="lg" role="img" aria-label="משרד התפוצות" data-tall style="--src:url(assets/logos-mono/tfutzot.png)"></span></div>
     </div>
   </div>
 </section>
